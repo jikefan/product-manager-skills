@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD 产品需求评审"
+  short_description: "对照项目代码审查PRD，指出表达歧义、逻辑冲突和需要补全的决策"
+  default_prompt: "使用 $prd-review 审查这份 PRD，对照现有代码检查表达、隐含假设和规则冲突，用产品能理解的话说明原因、影响和需要补全的问题。"

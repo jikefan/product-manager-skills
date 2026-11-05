@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品需求澄清与 PRD 共创"
+  short_description: "先梳理现有业务规则，再比较产品方案，与产品共同形成可评审PRD"
+  default_prompt: "使用 $prd-discovery 帮我澄清这个功能，核实相关现有规则，比较产品方案并明确规则变化和已有用户影响，再形成PRD；未定项不要替我决定。"

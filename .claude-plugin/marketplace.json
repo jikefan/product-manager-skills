@@ -1,0 +1,16 @@
+{
+  "name": "jikefan-pm-skills",
+  "description": "Product discovery and PRD review skills by jikefan",
+  "owner": {
+    "name": "jikefan",
+    "url": "https://github.com/jikefan"
+  },
+  "plugins": [
+    {
+      "name": "product-manager",
+      "version": "0.1.0",
+      "description": "Product discovery and PRD review grounded in real business rules. 用产品能懂的话澄清需求、比较方案、评审PRD。",
+      "source": "./"
+    }
+  ]
+}

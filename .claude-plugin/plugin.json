@@ -1,0 +1,20 @@
+{
+  "name": "product-manager",
+  "version": "0.1.0",
+  "description": "Product discovery and PRD review grounded in real business rules. 用产品能懂的话澄清需求、比较方案、评审PRD。",
+  "author": {
+    "name": "jikefan",
+    "url": "https://github.com/jikefan"
+  },
+  "homepage": "https://github.com/jikefan/product-manager-skills",
+  "repository": "https://github.com/jikefan/product-manager-skills",
+  "license": "MIT",
+  "keywords": [
+    "product-management",
+    "prd",
+    "discovery",
+    "requirements",
+    "agent-skills"
+  ],
+  "skills": "./skills/"
+}
