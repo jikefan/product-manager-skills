@@ -23,7 +23,7 @@ def expected_manifests(root: Path) -> dict[str, dict]:
     }
     claude_marketplace = {
         "name": MARKETPLACE_NAME,
-        "description": "Product discovery and PRD review skills by jikefan",
+        "description": "Product discovery, PRD review, and pre-PR review skills by jikefan",
         "owner": plugin["author"],
         "plugins": [{
             "name": plugin["name"], "version": plugin["version"],

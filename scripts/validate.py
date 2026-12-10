@@ -55,8 +55,8 @@ def validate_repository(root: Path) -> list[str]:
             errors.append(f"{relative}: differs from canonical manifest; run scripts/sync_manifests.py")
 
     skills = sorted((root / "skills").glob("*/SKILL.md"))
-    if {p.parent.name for p in skills} != {"prd-discovery", "prd-review"}:
-        errors.append("Expected discoverable prd-discovery and prd-review skill directories")
+    if {p.parent.name for p in skills} != {"prd-discovery", "prd-review", "pr-review"}:
+        errors.append("Expected discoverable prd-discovery, prd-review, and pr-review skill directories")
     for skill in skills:
         text = skill.read_text(encoding="utf-8")
         parts = text.split("---", 2)
@@ -125,7 +125,7 @@ def main() -> int:
         for error in errors:
             print("ERROR:", error)
         return 1
-    print("Validated: portable manifest, host catalogs, two self-contained skills, links and public-content checks.")
+    print("Validated: portable manifest, host catalogs, three self-contained skills, links and public-content checks.")
     return 0
 
 

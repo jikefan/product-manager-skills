@@ -1,7 +1,7 @@
 {
   "name": "product-manager",
-  "version": "0.1.0",
-  "description": "Product discovery and PRD review grounded in real business rules. 用产品能懂的话澄清需求、比较方案、评审PRD。",
+  "version": "0.2.0",
+  "description": "Product discovery, PRD review, and pre-PR visual/code gate grounded in real rules. 用产品能懂的话澄清需求、评审PRD，并在提交PR前完成视觉端到端、素材上云与架构审查。",
   "author": {
     "name": "jikefan",
     "url": "https://github.com/jikefan"
@@ -13,6 +13,7 @@
     "product-management",
     "prd",
     "discovery",
+    "pr-review",
     "requirements",
     "agent-skills"
   ],
