@@ -1,7 +1,7 @@
 {
   "name": "product-manager",
-  "version": "0.1.0",
-  "description": "Product discovery and PRD review grounded in real business rules. 用产品能懂的话澄清需求、比较方案、评审PRD。",
+  "version": "0.2.0",
+  "description": "Product discovery, PRD review, and pre-PR visual/code gate grounded in real rules. 用产品能懂的话澄清需求、评审PRD，并在提交PR前完成视觉端到端、素材上云与架构审查。",
   "author": {
     "name": "jikefan",
     "url": "https://github.com/jikefan"
@@ -13,21 +13,23 @@
     "product-management",
     "prd",
     "discovery",
+    "pr-review",
     "requirements",
     "agent-skills"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Product Manager Skills",
-    "shortDescription": "Product discovery and evidence-based PRD review",
-    "longDescription": "Clarify desired outcomes, inspect available product context, compare product approaches, and review PRDs in plain language before engineering design.",
+    "shortDescription": "Product discovery, PRD review, and pre-PR quality gate",
+    "longDescription": "Clarify desired outcomes, inspect available product context, review PRDs in plain language, and run lightweight pre-PR checks with cloud asset/CDN hygiene, real-browser visual E2E, architectural review, and product-intent rebuild.",
     "developerName": "jikefan",
     "category": "Productivity",
     "websiteURL": "https://github.com/jikefan/product-manager-skills",
     "supportURL": "https://github.com/jikefan/product-manager-skills/issues",
     "defaultPrompt": [
       "使用 prd-discovery 帮我澄清这个需求，先核实相关业务规则，再比较产品方案。",
-      "使用 prd-review 审查这份PRD，用产品能懂的话列出问题、原因和需要补全的决定。"
+      "使用 prd-review 审查这份PRD，用产品能懂的话列出问题、原因和需要补全的决定。",
+      "使用 pr-review 审查当前分支改动，只跑相关高门槛检查与素材上云核查，完成真实浏览器双视口视觉端到端验收与隔离架构审查，必要时提取产品优化点并按技术标准重写，输出 PR 回执单。"
     ]
   }
 }

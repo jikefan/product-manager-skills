@@ -1,6 +1,6 @@
 # Contributing
 
-欢迎改进需求澄清和 PRD 评审。优先提交能复现具体沟通问题的小改动，不为单个案例增加所有项目都要遵守的规则。
+欢迎改进需求澄清、PRD 评审和 PR 审查。优先提交能复现具体沟通或质量门禁问题的小改动，不为单个案例增加所有项目都要遵守的规则。
 
 ## 保持边界
 
@@ -29,7 +29,7 @@ claude plugin validate . --strict
 claude plugin validate .claude-plugin/plugin.json --strict
 ```
 
-当前Claude CLI的上述命令校验插件和marketplace；两个skill的正文、元数据及引用由仓库的Python校验器检查。
+当前Claude CLI的上述命令校验插件和marketplace；各skill的正文、元数据及引用由仓库的Python校验器检查。
 
 修改会影响对话行为时，用[人工回归场景](evals/scenarios.md)核对。报告使用了什么模型和输入、实际输出及限制；不要只写“测试通过”。复杂改动可用未看到预期答案的独立评审，注意训练样例与盲测的区别。
 
